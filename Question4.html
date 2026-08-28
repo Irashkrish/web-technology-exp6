@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Moving leaf</h2>
+
+<img id="img" src="img.jpeg" width="300"><br><br>
+
+<button onclick="moveRight()">Move</button>
+<button onclick="stopCar()">Stop</button>
+
+<script>
+var imgObj, animate;
+
+function init() {
+    imgObj = document.getElementById("img");
+    imgObj.style.position = "relative";
+    imgObj.style.left = "0px";
+}
+
+function moveRight() {
+    imgObj.style.left = parseInt(imgObj.style.left) + 10 + "px";
+    animate = setTimeout(moveRight, 50);
+}
+
+function stopCar() {
+    clearTimeout(animate);
+    imgObj.style.left = "10px";
+}
+
+window.onload = init;
+</script>
+
+</body>
+</html>

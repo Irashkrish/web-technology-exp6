@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Student Details</h2>
+<p id="demo"></p>
+
+<script>
+var student = [
+    {name: "John", regno: "UR13CS129", year: 1998},
+    {name: "Joseph", regno: "UR13CS130", year: 2002},
+    {name: "David", regno: "UR13CS131", year: 1999}
+];
+
+var text = "";
+
+for (var i = 0; i < student.length; i++) {
+    text += student[i].name + "'s Register Number is " + student[i].regno + "<br>";
+
+    if (student[i].year < 2000)
+        text += "Born before 2000<br><br>";
+    else
+        text += "Born after 2000<br><br>";
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>
